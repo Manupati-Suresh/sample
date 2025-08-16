@@ -1,1 +1,1 @@
-https://sample-manupati-suresh.vercel.app
+https://sample-5hhwk2pv2-manupati-sureshs-projects.vercel.app
