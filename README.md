@@ -1,1 +1,1 @@
-https://your-deployed-app-url.vercel.app
+https://sample-manupati-suresh.vercel.app
